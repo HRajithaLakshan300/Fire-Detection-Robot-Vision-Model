@@ -1,0 +1,214 @@
+# ================================================================
+# FIRE DETECTION PROJECT - GIT IGNORE
+# Last Updated: 2026-08-20
+# ================================================================
+
+# ================================================================
+# DATASET - DO NOT COMMIT (Large Image Files)
+# ================================================================
+# Training dataset images and labels (~70% of data)
+Fire-Detection/train/images/
+Fire-Detection/train/labels/
+
+# Validation dataset images and labels (~20% of data)
+Fire-Detection/valid/images/
+Fire-Detection/valid/labels/
+
+# Test dataset images and labels (~10% of data)
+Fire-Detection/test/images/
+Fire-Detection/test/labels/
+
+# ================================================================
+# MODEL WEIGHTS - DO NOT COMMIT (Large .pt files)
+# ================================================================
+# Last checkpoint (can be regenerated)
+FireDetectionAI/runs/fire_yolov8n/weights/last.pt
+
+# Best PyTorch model (optional - very large 100+ MB)
+# Note: Keep in releases or cloud storage if needed
+FireDetectionAI/runs/fire_yolov8n/weights/best.pt
+
+# Previous training runs (inference outputs)
+FireDetectionAI/runs/detect/
+FireDetectionAI/runs/*/weights/last.pt
+FireDetectionAI/runs/*/weights/*.pt
+
+# ================================================================
+# INFERENCE OUTPUTS - DO NOT COMMIT
+# ================================================================
+# Detection predictions and temporary outputs
+FireDetectionAI/runs/detect/predict/
+FireDetectionAI/runs/detect/predict-2/
+output/
+predictions/
+*.json
+*.xml
+
+# ================================================================
+# PYTHON & VIRTUAL ENVIRONMENT
+# ================================================================
+# Virtual environment
+env/
+venv/
+ENV/
+.venv
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ================================================================
+# IDE & EDITOR
+# ================================================================
+# VS Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-v][a-z]
+[._]sw[a-p]
+Session.vim
+.netrwhist
+
+# ================================================================
+# OS SPECIFIC
+# ================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ================================================================
+# JUPYTER & NOTEBOOKS
+# ================================================================
+.ipynb_checkpoints/
+*.ipynb
+.jupyter/
+
+# ================================================================
+# LOGS & TEMPORARY FILES
+# ================================================================
+*.log
+*.logs
+*.pot
+*.mo
+.Python
+*.pid
+*.seed
+*.pid.lock
+.cache
+.hypothesis/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ================================================================
+# ENVIRONMENT & SECRETS
+# ================================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# ================================================================
+# TEMPORARY & BUILD FILES
+# ================================================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.#*
+\#*\#
+
+# Build outputs
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+Makefile
+*.make
+
+# ================================================================
+# PROJECT SPECIFIC - NCNN & MODEL ARTIFACTS
+# ================================================================
+# Keep best_ncnn_model but ignore build artifacts
+FireDetectionAI/runs/*/weights/best_ncnn_model/*.a
+FireDetectionAI/runs/*/weights/best_ncnn_model/*.o
+FireDetectionAI/runs/*/weights/best_ncnn_model/CMakeFiles/
+
+# ================================================================
+# TRAINING ARTIFACTS TO IGNORE
+# ================================================================
+# Individual training batch images (keep only results.png)
+FireDetectionAI/runs/fire_yolov8n/train_batch*.jpg
+FireDetectionAI/runs/fire_yolov8n/val_batch*.jpg
+
+# Temporary weight backups from training
+*.pt.backup
+*.pt.old
+
+# ================================================================
+# NOTES & DOCUMENTATION (Optional)
+# ================================================================
+# Uncomment if you want to ignore local notes
+# notes.txt
+# TODO.md
+# LOCAL_NOTES/

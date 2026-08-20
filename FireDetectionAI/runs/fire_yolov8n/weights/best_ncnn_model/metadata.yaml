@@ -1,0 +1,20 @@
+description: Ultralytics best model trained on D:\deep learning projects\Fire-Detection\data.yaml
+author: Ultralytics
+date: '2026-07-09T01:59:08.686744'
+version: 8.4.90
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 320
+- 320
+names:
+  0: fire
+args:
+  batch: 1
+  quantize: null
+channels: 3
+end2end: false
